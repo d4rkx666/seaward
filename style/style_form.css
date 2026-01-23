@@ -1,0 +1,39 @@
+.contact-form-container {
+   background: white;
+   padding: 30px;
+}
+        
+/* Custom Underline Input Style */
+.form-control-underline {
+   border: none !important;
+   border-bottom: 1px solid black !important;
+   border-radius: 0 !important;
+   padding-left: 0 !important;
+   padding-right: 0 !important;
+   background-color: transparent !important;
+}
+.form-control-underline:focus {
+   box-shadow: none !important;
+   border-bottom: 1px solid #f37025 !important;
+}
+.btn-form-control-underline {
+   padding: 0px 20px 0px 20px !important;
+}.btn-form-control-underline:hover {
+   border-bottom: 1px solid #f37025 !important;
+}
+
+label { font-weight: 700; color: #1b263b; margin-bottom: 8px; }
+
+/* Placeholders */
+::placeholder { color: #adb5bd !important; opacity: 1; font-weight: 400; }
+
+/* Buttons */
+.btn-attach {
+   border: none;
+   border-bottom: 1px solid #0d1b2a;
+   border-radius: 0;
+   color: #1b263b;
+   font-weight: 500;
+   font-size: 1.2rem;
+   background: transparent;
+}

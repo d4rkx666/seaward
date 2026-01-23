@@ -1,0 +1,24 @@
+@media screen and (max-width: 575px) {
+   body{
+      padding-top: 82px;
+   }
+   .hero-h1{
+      font-size: 28px;
+   }
+
+   .hero-h2{
+      font-size: 28px;
+   }
+
+   .video{
+       height: 100vh;
+   }
+
+   .video video{
+       height: 100vh;
+   }
+
+   .h03 {
+      font-size: 20px !important;
+   }
+}
